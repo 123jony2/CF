@@ -14,7 +14,7 @@
 
 ### 作业提交
 
-- 提交入口为 [个人作业](https://workspace.jianguoyun.com/inbox/collect/aefeaf6e2d204bceac1c2196b1459a04/submit)和[小组案例报告](https://workspace.jianguoyun.com/inbox/collect/5823f62f1ed3469e86015cae5fe6f5f0/submit)。
+- 提交入口为 [个人作业 (HW-04)](https://workspace.jianguoyun.com/inbox/collect/aefeaf6e2d204bceac1c2196b1459a04/submit)和[小组案例报告](https://workspace.jianguoyun.com/inbox/collect/5823f62f1ed3469e86015cae5fe6f5f0/submit)。
 - 提交电子版。截止前如需更新，可再次提交同名文件。
 - 课程提交截止时间为通知所列日期的 **23:59 (北京时间)**。坚果云页面显示的是收件入口的有效期。提交内容和格式以各次作业及案例说明为准。
 
@@ -33,7 +33,7 @@
 
 ## 3. 个人作业
 
-> 请前往 [「**homework**」](homework/readme.md) 页面查看。
+> [HW-04 题目与材料](homework/HW-04.md) · [作业提交与 AI 使用说明](homework/readme.md)
 
 &emsp;
 
@@ -41,7 +41,7 @@
 
 ### 4.1 分组与展示
 
-- 全班自由组成 6 个小组，每组选择 1 个案例，每个案例最多由 2 个小组选择。
+- 课程共设 3 个案例。全班自由组成 6 个小组，每组负责 1 个案例，每个案例由 2 个小组分别展示。
 - 每组课堂展示 20–30 分钟。
 
 ### 4.2 案例资料和要求
@@ -57,7 +57,7 @@
 
 ### 4.4 分组情况
 
-> 待更新
+> 待更新 (助教协助大家分完组后更新)
 
 &emsp;
 
@@ -67,8 +67,6 @@
 - 考试安排在第 18–19 周。
 - 考试采用闭卷形式，可携带一张 A4 备忘纸 (正反两面均可记录) 和计算器 (普通计算器或金融计算器)。
 - 请将手机调至静音或关闭状态，考试期间不得使用手机。
-
-
 
 <!-- 往期课程内容和进度，仅供备查
 | 周次    | 主题                                           | 学时 | 章节          |

@@ -1,6 +1,6 @@
 ## 作业提交
 
-- 提交入口为 [个人作业](https://workspace.jianguoyun.com/inbox/collect/aefeaf6e2d204bceac1c2196b1459a04/submit)和[小组案例报告](https://workspace.jianguoyun.com/inbox/collect/5823f62f1ed3469e86015cae5fe6f5f0/submit)。
+- 提交入口为 [个人作业 (HW-04)](https://workspace.jianguoyun.com/inbox/collect/aefeaf6e2d204bceac1c2196b1459a04/submit)和[小组案例报告](https://workspace.jianguoyun.com/inbox/collect/5823f62f1ed3469e86015cae5fe6f5f0/submit)。
 - 提交电子版。截止前如需更新，可再次提交同名文件。
 - 个人作业的日期见[课程通知](../README.md)，提交格式以每次作业的要求为准。小组案例的提交内容与格式见[案例报告和展示要求](../cases/案例报告和展示要求.md)。
 - 课程提交截止时间为规定日期的 **23:59 (北京时间)**。坚果云页面显示的是收件入口的有效期。
